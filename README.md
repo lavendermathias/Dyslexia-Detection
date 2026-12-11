@@ -71,7 +71,7 @@ flowchart LR
     A[Handwriting photo] --> B{OCR engine<br/>easyocr / tesseract}
     B -->|text| C[Linguistic feature<br/>extraction ×4]
     C --> D[Tabular classifier<br/>calibrated RF / GB]
-    A --> E[Whole-sample CNN<br/>YOLO11n-cls]
+    A --> E[Whole-sample CNN<br/>YOLOv8n-cls]
     F[Letter crops<br/>optional] --> G[Per-letter CNN<br/>ConvNeXt-Tiny · Gambo]
     D --> H[[Weighted blend<br/>config.yaml]]
     E --> H
